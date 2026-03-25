@@ -1,0 +1,1 @@
+# ClipCraft source package

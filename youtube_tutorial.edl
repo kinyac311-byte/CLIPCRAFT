@@ -1,0 +1,20 @@
+TITLE: Sample YouTube Tutorial Edit
+FCM: NON-DROP FRAME
+
+001  AX       AA/V  C  00:00:00:00 00:00:05:00 00:00:00:00 00:00:05:00
+* INTRO: Logo animation + title card
+
+002  AX       AA/V  C  00:00:05:00 00:00:45:00 00:00:05:00 00:00:45:00
+* TALKING HEAD: Host introduces topic
+
+003  AX       AA/V  D  00:00:45:00 00:01:30:00 00:00:45:00 00:01:30:00
+* B-ROLL: Screen capture of code editor (dissolve in)
+
+004  AX       AA/V  C  00:01:30:00 00:02:15:00 00:01:30:00 00:02:15:00
+* TALKING HEAD: Step-by-step explanation
+
+005  AX       AA/V  C  00:02:15:00 00:03:00:00 00:02:15:00 00:03:00:00
+* B-ROLL: Terminal output and results
+
+006  AX       AA/V  D  00:03:00:00 00:03:30:00 00:03:00:00 00:03:30:00
+* OUTRO: Call to action + end screen (dissolve out)
